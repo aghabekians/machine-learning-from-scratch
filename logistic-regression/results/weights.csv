@@ -1,0 +1,13 @@
+feature,weight
+intercept,-0.98748582
+hour_sin,0.01342638
+hour_cos,0.18354836
+is_rush,0.46750804
+is_weekend,-0.37838174
+holiday,-0.33825747
+w_rain,0.07261695
+w_snow,0.01629521
+w_other,0.19914304
+temp,-0.59117365
+prev_hour,1.62158434
+prev_week,1.49141751

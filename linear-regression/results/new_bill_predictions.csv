@@ -1,0 +1,5 @@
+vcpu_hours,tier,load,traffic_100gb,predicted_bill_usd
+75,2,3,4,270.62
+125,1,2,5,264.00
+195,3,5,9,496.64
+65,1,1,2,169.82

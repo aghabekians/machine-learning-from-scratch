@@ -1,0 +1,36 @@
+{
+  "raw_rows": 20,
+  "duplicates_removed": 1,
+  "invalid_target_rows_removed": 1,
+  "invalid_weight_or_gloss_rows_removed": 1,
+  "eligible_rows": 17,
+  "positives": 8,
+  "conflicting_encoded_patterns": 1,
+  "loo_accuracy": 0.8235294117647058,
+  "loo_majority_accuracy": 0.5294117647058824,
+  "loo_correct": 14,
+  "loo_confusion_matrix": [
+    [
+      8,
+      1
+    ],
+    [
+      2,
+      6
+    ]
+  ],
+  "final_training_accuracy": 0.9411764705882353,
+  "example_binary_features": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "example_prediction": 1,
+  "final_imputation": {
+    "pitch_hz": 222.5,
+    "gloss": 3.5,
+    "spot": "white",
+    "stem": "dry"
+  }
+}

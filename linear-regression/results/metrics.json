@@ -1,0 +1,36 @@
+{
+  "raw_rows": 28,
+  "duplicates_removed": 1,
+  "invalid_targets_removed": 1,
+  "eligible_rows": 26,
+  "profile_groups": 25,
+  "grouped_oof": {
+    "mae": 36.977142033147814,
+    "mse": 18815.876621182142,
+    "rmse": 137.1709758701969,
+    "r2": 0.4734747096338491
+  },
+  "grouped_mean_baseline": {
+    "mae": 107.42974358974358,
+    "mse": 39602.67701880342,
+    "rmse": 199.00421357047549,
+    "r2": -0.10820300517533421
+  },
+  "final_training_on_original_targets": {
+    "mae": 35.026895126550095,
+    "mse": 19139.000435812835,
+    "rmse": 138.34377628145342,
+    "r2": 0.46443272536981994
+  },
+  "final_training_target_cap_usd": [
+    160.125,
+    491.125
+  ],
+  "final_imputation": {
+    "vcpu_hours": 115.0,
+    "traffic_100gb": 5.0,
+    "tier": 2.0,
+    "load": 3.0
+  },
+  "final_design_rank": 5
+}
